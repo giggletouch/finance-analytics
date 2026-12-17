@@ -7,7 +7,7 @@
   <name>ДенежныеПотоки</name>
   <synonym>
     <key>ru</key>
-    <value>Денежные потоки</value>
+    <value>Отчёт о движении денежных средств</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <mainDataCompositionSchema>Report.ДенежныеПотоки.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
