@@ -42,6 +42,7 @@
   <catalogs>Catalog.СтатьиДоходовИРасходов</catalogs>
   <catalogs>Catalog.ЦентрыФинансовойОтветственности</catalogs>
   <catalogs>Catalog.ПлановыеСметы</catalogs>
+  <catalogs>Catalog.КатегорииРасходов</catalogs>
   <documents>Document.ПервичныйДокумент</documents>
   <documents>Document.КорректировочныйДокумент</documents>
   <documents>Document.БухгалтерскаяПроводка</documents>
