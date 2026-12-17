@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="897b004f-0ec3-48e9-9bb1-9b3ba9a3572d">
+  <producedTypes>
+    <selectionType typeId="c0587606-eef0-467f-b0bb-f2f43eb399c7" valueTypeId="d9bd046f-c567-4817-baa0-57d3715856fd"/>
+    <listType typeId="e6563969-e027-4f90-8181-8661e85e7aaa" valueTypeId="591d3bd2-3353-4e52-a1cc-f491339c5d9f"/>
+    <managerType typeId="b8be96a4-ab59-4ff6-8939-1308f9cfdbc7" valueTypeId="9ca59a9e-6b83-4ed0-914e-fcfb05a48f4e"/>
+    <recordSetType typeId="85fa684d-4095-4140-9421-a936e58dd938" valueTypeId="6b2a3464-6025-41c0-91e6-06e9eeaa8220"/>
+    <recordKeyType typeId="bb997ee0-8289-4320-a958-a08f91520cb5" valueTypeId="249791b1-5ac1-4930-a1b5-ab7c36ae279e"/>
+    <recordType typeId="94063658-1c36-4329-9418-f88dc4f0b736" valueTypeId="65b684aa-b185-411f-9d3e-28219603f53c"/>
+  </producedTypes>
+  <name>ФинансовыеПоказатели</name>
+  <synonym>
+    <key>ru</key>
+    <value>Финансовые показатели</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="be524f12-d64f-4cf3-8770-fc84f43357c3">
+    <name>ФактическиеДоходы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фактические доходы</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="8574ce72-a3b5-4034-8d43-08fe413929ce">
+    <name>ФактическиеРасходы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фактические расходы</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="8c29b1a8-ff45-48d7-8441-db23ddc2719d">
+    <name>ЦентрОтветственности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Центр ответственности</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЦентрыФинансовойОтветственности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="aef5bd9b-1b63-4746-8e25-af9fb5fd0b11">
+    <name>Статья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатьиДоходовИРасходов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

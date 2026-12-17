@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8ada6420-a8c3-4d89-98c5-7db6af4ba055">
+  <producedTypes>
+    <objectType typeId="f8ad5713-2444-4985-820e-2e18e2dbaff9" valueTypeId="12e4b40c-a455-47eb-a24b-65d17ff63042"/>
+    <managerType typeId="f1c63c6f-e831-461e-bc5a-e9ab64803c77" valueTypeId="d7cb1565-092a-46d7-b5d2-d8a90c128c56"/>
+  </producedTypes>
+  <name>АнализФинансовогоПоложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Анализ финансового положения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.АнализФинансовогоПоложения.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="3fba7c35-f69a-42f4-b4c1-52d0e759cb8a">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

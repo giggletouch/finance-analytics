@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ff19f17e-a454-4af3-9471-6aedbf0e2cad">
+  <producedTypes>
+    <objectType typeId="25f8ed6f-1add-4398-8c87-ee83d7ad7102" valueTypeId="73f153a8-f815-45ba-be3c-9a438ee21361"/>
+    <refType typeId="de409e35-6e8f-42a1-b14a-ab52f9b147d9" valueTypeId="812d36bc-40a3-4c04-a7db-3e79ff36b30f"/>
+    <selectionType typeId="e7bc3f72-7794-4d75-b2c6-e87a47902737" valueTypeId="4d74b090-06ef-43c5-83fa-dba039dd8795"/>
+    <listType typeId="eff0d83c-fab2-4296-a0c9-17187508de06" valueTypeId="8dc76df3-3090-4c84-bc91-9aca4bfe4b21"/>
+    <managerType typeId="5d9ac906-62ab-4824-9c21-164b5b344c18" valueTypeId="24cf7318-3432-40cd-9b01-fbacd6a5c50d"/>
+  </producedTypes>
+  <name>СтатьиДоходовИРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статьи доходов и расходов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СтатьиДоходовИРасходов.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.СтатьиДоходовИРасходов.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="ab06cee0-05b5-48ef-8cb1-7703add0bb47">
+    <name>ВидДеятельности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид деятельности</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыДеятельности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="43aefcd0-4bd1-4f51-b531-290dcef77615">
+    <name>ХарактерСтатьи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Характер статьи</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ХарактерыСтатей</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba7eb879-6202-408e-b15b-fba4211fc9d7">
+  <producedTypes>
+    <objectType typeId="8ea7b3d5-426a-4e36-adf5-a53ea16d4ab6" valueTypeId="708999f2-bfa1-4080-9525-d2dff89287ce"/>
+    <refType typeId="ae8804de-068a-4b8d-9d65-d66c3824baf6" valueTypeId="d8e1389f-119c-440d-8399-0646a0ace22a"/>
+    <selectionType typeId="84e8d30b-267c-47b8-a897-db2edc908cd4" valueTypeId="07a040f8-6f8e-48d3-9e6f-93d7ffedca57"/>
+    <listType typeId="0ffa0a34-6362-4959-a738-5352f7109bb7" valueTypeId="ee6e62b0-cb53-4aa9-9907-28e6f2ee90ed"/>
+    <managerType typeId="da14bab9-14f6-47d0-b548-330563a9e9db" valueTypeId="e19399f1-5529-4e55-ba53-1f77058870cd"/>
+  </producedTypes>
+  <name>КорректировочныйДокумент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Корректировочный документ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.КорректировочныйДокумент.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <basedOn>Document.ПервичныйДокумент</basedOn>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.ФинансовыеПоказатели</registerRecords>
+  <registerRecords>AccumulationRegister.ОтклоненияОтПлана</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="511e66ae-d592-4431-8fbe-e1760cf36cb8">
+    <name>ПервоначальнаяОперация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Первоначальная операция</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ПервичныйДокумент</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9c86120b-3d86-4747-82b6-dc6843e6f3fa">
+    <name>ПричинаКорректировки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Причина корректировки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a73bb9f8-68e0-46b3-9e1a-4165869b70ea">
+    <name>НовоеЗначениеПоказателя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Новое значение показателя</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c0e01970-8dc4-4e4b-ad94-9c13472de7d7">
+    <name>ПервоначальнаяСумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Первоначальная сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>

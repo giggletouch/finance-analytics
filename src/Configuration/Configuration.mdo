@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c8a110d-4a97-4f9d-b3b0-b5ab87eee4bc">
+  <name>ФинансоваяАналитика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Система финансовой аналитики</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="5836d020-8737-4538-a3fd-f1a1d59f2120"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="f71a5680-b0a5-4387-bcfd-090eb44e7973"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="a17d0506-4fe9-4632-b81e-58e1f95368ed"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="59409342-c0b6-4169-a0da-bfbff085497f"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="e170076c-2adf-4667-ba78-8103381fa011"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="439b5a91-9b57-4aa8-bddd-a864d373fdc2"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="a29cc6cc-4038-4b78-9f52-90b48d545617"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <clientApplicationWindowsOpenVariant>OpenDataInDialogs</clientApplicationWindowsOpenVariant>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.5.1</compatibilityMode>
+  <languages uuid="2c749257-5b15-4bc9-90cc-35e743bd7584">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <catalogs>Catalog.СтатьиДоходовИРасходов</catalogs>
+  <catalogs>Catalog.ЦентрыФинансовойОтветственности</catalogs>
+  <catalogs>Catalog.ПлановыеСметы</catalogs>
+  <documents>Document.ПервичныйДокумент</documents>
+  <documents>Document.КорректировочныйДокумент</documents>
+  <documents>Document.БухгалтерскаяПроводка</documents>
+  <enums>Enum.ВидыДеятельности</enums>
+  <enums>Enum.ХарактерыСтатей</enums>
+  <reports>Report.ДенежныеПотоки</reports>
+  <reports>Report.АнализФинансовогоПоложения</reports>
+  <accumulationRegisters>AccumulationRegister.ФинансовыеПоказатели</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.ОтклоненияОтПлана</accumulationRegisters>
+</mdclass:Configuration>

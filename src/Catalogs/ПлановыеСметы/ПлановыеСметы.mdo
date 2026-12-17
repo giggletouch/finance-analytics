@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a42359ee-eca1-4506-992b-c978e62b3216">
+  <producedTypes>
+    <objectType typeId="ea950b8f-8bfc-4f48-8761-c23e7b16218a" valueTypeId="291ad6fa-c6bb-4992-86ee-507a8b4492ae"/>
+    <refType typeId="81505a89-1402-4b04-83cc-ec90ec146821" valueTypeId="4bc4f474-edb6-4582-9552-418ff280b49a"/>
+    <selectionType typeId="a367cb4d-277a-4d88-9894-a4f25738bad4" valueTypeId="c393d9ca-a20a-4e05-bcc9-6ec79a35f26a"/>
+    <listType typeId="39825309-be47-4efe-a41f-93a15e47d2f6" valueTypeId="3d98a3ef-538c-41c3-90bf-1b88a6d3ea79"/>
+    <managerType typeId="35eef240-0567-4af4-beed-2c09a5aa9efc" valueTypeId="74823969-2047-4e78-9832-aa5c04c142d4"/>
+  </producedTypes>
+  <name>ПлановыеСметы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Плановые сметы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПлановыеСметы.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ПлановыеСметы.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="8f689d9e-8e5b-494b-9315-00d46ea0db40">
+    <name>ПериодПлана</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период плана</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="757f41ba-0ab6-4fca-8863-c70d05583eff">
+    <name>ЦентрОтветственности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Центр ответственности</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЦентрыФинансовойОтветственности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="b6eca4ff-2fe7-4009-8230-674881011046">
+    <producedTypes>
+      <objectType typeId="08ebf8dc-a249-4463-b37e-665c2911f10a" valueTypeId="6f50636b-a19f-443c-b779-e43d07809e57"/>
+      <rowType typeId="3cbdfcc4-641f-4870-b9e8-7a4d500ff0cf" valueTypeId="e8ce2342-a6ec-4835-991f-fec2aad18f9d"/>
+    </producedTypes>
+    <name>Показатели</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показатели</value>
+    </synonym>
+    <attributes uuid="0fa993e9-76e0-4881-a25c-a79b7e151cbf">
+      <name>Статья</name>
+      <synonym>
+        <key>ru</key>
+        <value>Статья</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.СтатьиДоходовИРасходов</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="6f9381bb-dabd-4601-857b-0d5fbced8a05">
+      <name>ПлановаяСумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Плановая сумма</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Catalog>

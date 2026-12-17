@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="949c7e34-fb2f-4bb3-9dbb-d210a1c508ce">
+  <producedTypes>
+    <refType typeId="261ee6f3-0bf2-47ea-a2cd-1a79aa9748ec" valueTypeId="4931ca9e-35a1-43d9-b49f-ad3019670332"/>
+    <listType typeId="b1458695-0fe1-4749-b9d8-974352ed669d" valueTypeId="6222c22c-76c4-4a2f-b630-3f15f63aa124"/>
+    <managerType typeId="fc4ecee9-6007-4018-9601-ccd5fc37a239" valueTypeId="4154daa4-3ff2-4949-8043-fb1b984a13d9"/>
+  </producedTypes>
+  <name>ВидыДеятельности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды деятельности</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="4d33d5f5-3761-40c9-9d40-7f937cd7251e">
+    <name>Операционная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Операционная</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="05ea0a9c-1759-4617-9254-f3e9397073a1">
+    <name>Инвестиционная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инвестиционная</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0e74379e-c240-4f93-bd47-184a7c641549">
+    <name>Финансовая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Финансовая</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

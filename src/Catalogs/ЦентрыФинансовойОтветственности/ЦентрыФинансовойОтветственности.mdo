@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="04f08c48-b449-43fc-8b91-a12c2e5aaeed">
+  <producedTypes>
+    <objectType typeId="03dd1634-63b7-479b-a269-7c12768ec052" valueTypeId="14072d63-673f-4cfc-ac8e-bfc7ca48d7e1"/>
+    <refType typeId="324fc797-793d-4018-868f-cb8d028b0634" valueTypeId="5f52e56d-f578-4436-8759-43c5eec34196"/>
+    <selectionType typeId="c0bb755a-d40d-4d97-bb87-a45adfc33363" valueTypeId="1df7819f-73ff-43bd-834b-e2f14b39ccab"/>
+    <listType typeId="f203dfd1-b6fa-4142-bad0-3d7ff60d0ad4" valueTypeId="27fca840-347f-4389-8071-9a5fda669244"/>
+    <managerType typeId="972f48ca-6b45-46aa-bba3-46550e2b1827" valueTypeId="5c6a286a-0b57-46dc-b5d8-b5eba62ea724"/>
+  </producedTypes>
+  <name>ЦентрыФинансовойОтветственности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Центры финансовой ответственности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ЦентрыФинансовойОтветственности.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ЦентрыФинансовойОтветственности.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="aa885a90-d993-43b7-beb3-e8f1f17f902c">
+    <name>Руководитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6fd6031e-4107-4229-849e-9bce5d7b53b5">
+  <producedTypes>
+    <objectType typeId="aca15b28-d514-459d-a422-fa7b60d81fe4" valueTypeId="f63fd369-cc90-4717-a992-bf3dd44f095b"/>
+    <managerType typeId="99cd188d-1d27-4bfa-bc51-2b569dcb6682" valueTypeId="ba07cc7e-5e89-43a1-9224-2425f84031b7"/>
+  </producedTypes>
+  <name>ДенежныеПотоки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Денежные потоки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ДенежныеПотоки.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="d4b253aa-431f-4874-aa46-ab0791fc3a2f">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

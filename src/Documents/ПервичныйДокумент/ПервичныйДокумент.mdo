@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e1ff7abd-f839-4f64-bc55-ff04637f2127">
+  <producedTypes>
+    <objectType typeId="6f7b39da-2a69-47d3-adf2-9f6c3939fa31" valueTypeId="3317205d-cd62-440a-8e18-9723aede2f97"/>
+    <refType typeId="3237ec2e-b50d-4a43-a917-d4738e00a280" valueTypeId="f718865a-acc7-44c6-a814-0bfc5389a0f1"/>
+    <selectionType typeId="62c290ef-a6d1-4d30-ad80-ebab8ebbe1ac" valueTypeId="962f91ad-375b-4b09-8e5e-74e1ac5ba9b1"/>
+    <listType typeId="74957cf4-d689-43c5-8055-5e9c1a4fe44b" valueTypeId="b956d786-41eb-484e-9381-c2315fbf93b2"/>
+    <managerType typeId="3df34970-26c0-4f8e-832a-f82f0f7fe4e8" valueTypeId="6850779b-dab4-4953-a115-6002fdaec7d5"/>
+  </producedTypes>
+  <name>ПервичныйДокумент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Первичный документ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПервичныйДокумент.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.ФинансовыеПоказатели</registerRecords>
+  <registerRecords>AccumulationRegister.ОтклоненияОтПлана</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="85dcf926-9a7c-44b3-a1f3-3207a1593b60">
+    <name>ЦентрОтветственности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Центр ответственности</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЦентрыФинансовойОтветственности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="61f91659-61e4-41c8-8a35-75cd71d38b3e">
+    <name>Статья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатьиДоходовИРасходов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="206fdd99-cf18-498e-b44e-5a7488895864">
+    <name>СуммаОперации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма операции</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1ebe8892-72bc-4dfb-a6ae-ba974d588940">
+    <name>Содержание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Содержание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>

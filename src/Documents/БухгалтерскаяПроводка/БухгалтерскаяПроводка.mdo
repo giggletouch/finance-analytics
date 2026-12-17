@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e2a2a796-b6f2-491c-b9a5-8aaa97ad2ddb">
+  <producedTypes>
+    <objectType typeId="8a4afd01-ca11-4d2d-b90b-8ba5886e6052" valueTypeId="c65f904b-0966-42fe-b7ee-107039452f75"/>
+    <refType typeId="2cda05de-a151-499f-afcf-cef1fee5753b" valueTypeId="9da8dec1-0d17-4c9d-b639-2b25c50572be"/>
+    <selectionType typeId="2c5fcf03-aee0-475b-9873-5892c8c61d2f" valueTypeId="ea20f43c-ec4a-46ec-adfa-227051043353"/>
+    <listType typeId="1b0c5e83-e909-44ab-a229-7373cf2a1612" valueTypeId="4dbb6dc2-955f-40fb-abae-9b0aa2a37823"/>
+    <managerType typeId="09b06fab-bbff-4f3b-9f1a-0d70fc466325" valueTypeId="f4392ce8-bcc2-462c-8086-5c8196d48eb6"/>
+  </producedTypes>
+  <name>БухгалтерскаяПроводка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бухгалтерская проводка</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.БухгалтерскаяПроводка.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.ФинансовыеПоказатели</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="286c2452-2986-40bd-8477-31b4976be0c0">
+    <name>СчетДебета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Счет дебета</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c0bb2209-c4bf-46c1-b885-6546fa75ebd6">
+    <name>СчетКредита</name>
+    <synonym>
+      <key>ru</key>
+      <value>Счет кредита</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ac38c1cc-0990-4b73-ac87-70eb2b55c225">
+    <name>СуммаПроводки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма проводки</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b908c49a-c266-4550-b07b-a151164e2bad">
+    <name>Основание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основание</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ПервичныйДокумент</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9c68a2cb-64dc-4735-98b6-2a686c70ec97">
+    <name>ЦентрОтветственности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Центр ответственности</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЦентрыФинансовойОтветственности</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="bc86e348-023b-4e27-945d-0ae1a95fba37">
+    <name>Статья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатьиДоходовИРасходов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>

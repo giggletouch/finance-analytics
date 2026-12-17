@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d262b886-fd9c-42c4-b451-890864064b48">
+  <producedTypes>
+    <selectionType typeId="e0e327db-5fe8-49ca-bfdd-51e878385d2c" valueTypeId="484780fe-01a8-4cdf-8900-95ef9acbd9b1"/>
+    <listType typeId="e181055e-b4e0-4ec3-870a-e96b065028b7" valueTypeId="e37cc95c-28b3-489f-8526-346549d1da52"/>
+    <managerType typeId="f4ec4f5d-7ee3-40a7-99b4-27a16b3fea11" valueTypeId="09372b1a-1eb4-4d23-90d2-512e64e14131"/>
+    <recordSetType typeId="7b2840e2-6998-4ae8-a779-8a22e8b391a7" valueTypeId="e1e8488b-7c5e-46db-9f95-814e88b281ed"/>
+    <recordKeyType typeId="0f1bfbaf-951c-4cd8-b3d9-424f15ad62d8" valueTypeId="087ca634-841f-452e-8c1e-89298d3411a0"/>
+    <recordType typeId="e78ed484-3626-473f-857f-99de0b31d26b" valueTypeId="72e9ed35-6db8-4dd4-b036-7f8044bb42d6"/>
+  </producedTypes>
+  <name>ОтклоненияОтПлана</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отклонения от плана</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="ed333298-3026-4ed5-b0a9-a2b76b612117">
+    <name>АбсолютноеОтклонение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Абсолютное отклонение</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="84abcfc1-0cbe-465a-82c5-aea1494e0659">
+    <name>ОтносительноеОтклонение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Относительное отклонение</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="fb33041d-27a6-4735-adc6-b4d26f37dff5">
+    <name>Статья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатьиДоходовИРасходов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="a83ee61b-d98b-47db-bd36-34dcb877a840">
+    <name>ПериодПлана</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период плана</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>
