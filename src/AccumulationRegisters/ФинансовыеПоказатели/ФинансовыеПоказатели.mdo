@@ -13,6 +13,7 @@
     <key>ru</key>
     <value>Финансовые показатели</value>
   </synonym>
+  <comment>это финансовые показатели </comment>
   <useStandardCommands>true</useStandardCommands>
   <registerType>Turnovers</registerType>
   <dataLockControlMode>Managed</dataLockControlMode>
